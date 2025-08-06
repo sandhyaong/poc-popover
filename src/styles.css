@@ -1,0 +1,43 @@
+/* You can add global styles to this file, and also import other style files */
+/* .popover-content {
+    font-size: 14px;
+    color: #333;
+    width: 200px;
+  }
+  
+  .close-btn {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 3px;
+  } */
+  .popover-content {
+    white-space: nowrap;
+    min-width: 180px;
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    position: absolute;
+    z-index: 1000;
+  }
+  
+  .close-btn {
+    margin-top: 5px;
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+  
+  .close-btn:hover {
+    background-color: darkred;
+  }
+  
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
